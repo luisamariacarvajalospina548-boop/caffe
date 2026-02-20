@@ -1,0 +1,192 @@
+@import url('https://fonts.googleapis.com/css2?family=Miniver&family=Poppins:wght@300;400;700&display=swap');
+/* Reset y Fuentes */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Poppins", sans-serif;
+}
+
+header {
+    position: fixed;
+    width: 100%;
+    z-index: 100; 
+    background-color: #3b141c;
+    top: 0;
+}
+
+.navbar {
+    display: flex;
+    padding: 10px 50px; /* Más espacio a los lados */
+    align-items: center;
+    justify-content: space-between;
+    height: 80px;
+}
+
+.nav-logo {
+    text-decoration: none;
+    color: white;
+}
+
+/* MENÚ PARA ESCRITORIO */
+.nav-menu {
+    display: flex;
+    list-style: none;
+    gap: 15px;
+}
+
+.nav-link {
+    padding: 10px 18px;
+    color: white;
+    text-decoration: none;
+    transition: 0.3s ease;
+}
+
+.nav-link:hover {
+    color: #3b141c;
+    background-color: #e2750f;
+    border-radius: 20px;
+}
+
+/* ICONOS Y HAMBURGUESA */
+.nav-actions {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+.nav-login {
+    color: white;
+    font-size: 1.2rem;
+}
+
+.hamburger span {
+    display: block;
+    width: 28px;
+    height: 3px;
+    background: white;
+    margin: 5px 0;
+}
+
+/* HERO SECTION */
+.hero-section {
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    background-color: #3b141c;
+    color: white;
+    padding-top: 80px;
+}
+
+.section-content {
+    display: flex;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 20px;
+    align-items: center;
+    gap: 40px;
+}
+
+.hero-details { 
+    flex: 1; 
+}
+.hero-image {
+    width: 100%;
+    max-width: 550px;
+    filter: drop-shadow(0 20px 30px rgba(0,0,0,0.5));
+}
+.hero-image-wrapper { 
+    flex: 1; 
+    text-align: center; 
+}
+
+.hero-details .title {
+    font-family: 'Miniver', cursive; 
+    color: #e2750f; 
+    font-size: 4.5rem; 
+    margin-bottom: 10px;
+    font-weight: normal;
+}
+
+.hero-details .subtitle {
+    font-size: 2.8rem;
+    font-weight: 400;
+    line-height: 1.1;
+    color: white;
+    margin-bottom: 20px;
+}
+.hero-details .subtitle {
+    font-size: 2.8rem;
+    font-weight: 400;
+    line-height: 1.1;
+    color: white;
+    margin-bottom: 20px;
+}
+
+.buttons { 
+    display: flex; 
+    gap: 20px; 
+    margin-top: 30px; 
+}
+
+.button {
+    padding: 15px 35px;
+    border-radius: 15px; /* Bordes menos redondeados, más rectangulares */
+    font-weight: 800;
+    font-size: 0.9rem;
+    text-decoration: none;
+    transition: 0.3s ease;
+    text-transform: uppercase; /* Texto en Mayúsculas */
+    border: none;
+}
+
+.order-now, .contact-us {
+    background-color: #e2750f; 
+    color: white;
+}
+.button:hover {
+    filter: brightness(1.1);
+    transform: translateY(-3px);
+}
+.contact-us { 
+    color: white; 
+}
+.btn-contactos {
+    display: inline-block;
+    padding: 12px 30px;
+    background-color: #f57c00;
+    color: #fff;
+    text-decoration: none;
+    border-radius: 25px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.btn-contactos:hover {
+    background-color: #e86c00;
+}
+
+/* RESPONSIVE (MÓVIL) */
+@media (max-width: 768px) {
+    .nav-menu {
+        display: none; /* Se oculta */
+        position: absolute;
+        top: 80px;
+        left: 0;
+        width: 100%;
+        background-color: #3b141c;
+        flex-direction: column;
+        padding: 20px 0;
+    }
+
+    .menu-toggle:checked ~ .nav-menu {
+        display: flex; /* Aparece al hacer clic */
+    }
+
+    .section-content {
+        flex-direction: column-reverse;
+        text-align: center;
+    }
+
+    .hero-details .subtitle { font-size: 2.5rem; }
+}

@@ -1,0 +1,170 @@
+@import url('https://fonts.googleapis.com/css2?family=Miniver&family=Poppins:wght@300;400;700&display=swap');
+/* Reset y Fuentes */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Poppins", sans-serif;
+}
+
+header {
+    position: fixed;
+    width: 100%;
+    z-index: 100; 
+    background-color: #3b141c;
+    top: 0;
+}
+
+.navbar {
+    display: flex;
+    padding: 10px 50px; /* Más espacio a los lados */
+    align-items: center;
+    justify-content: space-between;
+    height: 80px;
+}
+
+.nav-logo {
+    text-decoration: none;
+    color: white;
+}
+/* MENÚ PARA ESCRITORIO */
+.nav-menu {
+    display: flex;
+    list-style: none;
+    gap: 15px;
+}
+
+.nav-link {
+    padding: 10px 18px;
+    color: white;
+    text-decoration: none;
+    transition: 0.3s ease;
+}
+
+.nav-link:hover {
+    color: #3b141c;
+    background-color: #e2750f;
+    border-radius: 20px;
+}
+
+/* ICONOS Y HAMBURGUESA */
+.nav-actions {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+.nav-login {
+    color: white;
+    font-size: 1.2rem;
+}
+
+.hamburger span {
+    display: block;
+    width: 28px;
+    height: 3px;
+    background: white;
+    margin: 5px 0;
+}
+
+/* --- ESTILOS PÁGINA MENÚ --- */
+.menu-page {
+    background-color: #2a1015; /* Fondo un poco más oscuro que el vino */
+    padding: 120px 20px 60px;
+    text-align: center;
+    min-height: 100vh;
+}
+
+.main-title {
+    color: white;
+    font-size: 2.5rem;
+    font-weight: 800;
+    margin-bottom: 40px;
+    display: inline-block;
+    border-bottom: 4px solid #e2750f; /* Raya naranja abajo del título */
+    padding-bottom: 5px;
+}
+
+.menu-grid {
+    display: grid;
+    /* 3 columnas en desktop, se ajusta solo en móvil */
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 30px;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.category-card {
+    background-color: #3b141c; /* Color Vino de la guía */
+    border-radius: 20px;
+    padding: 30px 20px;
+    transition: 0.3s;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    border: 1px solid rgba(255,255,255,0.1);
+}
+
+.category-card:hover {
+    transform: scale(1.03);
+    box-shadow: 0 10px 20px rgba(0,0,0,0.3);
+}
+
+.category-card img {
+    width: 120px;
+    height: 120px;
+    object-fit: contain;
+    margin-bottom: 20px;
+}
+
+.category-card h3 {
+    color: white;
+    margin-bottom: 15px;
+    font-size: 1.4rem;
+}
+
+.category-card p {
+    color: #e8d0b8; /* Color crema suave */
+    font-size: 0.9rem;
+    line-height: 1.5;
+    margin-bottom: 25px;
+    height: 60px; /* Para que todos los textos midan lo mismo */
+}
+
+/* BOTONES DE LA TARJETA */
+.card-btns {
+    display: flex;
+    gap: 10px;
+    width: 100%;
+    justify-content: center;
+}
+
+.btn-buy, .btn-details {
+    padding: 8px 15px;
+    border-radius: 8px;
+    font-weight: 700;
+    font-size: 0.85rem;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.btn-buy {
+    background-color: #e2750f; /* Naranja de la guía */
+    color: white;
+}
+
+.btn-details {
+    background-color: #e2750f; /* Naranja más claro */
+    color: white;
+}
+
+.btn-buy:hover, .btn-details:hover {
+    filter: brightness(1.2);
+}
+
+/* RESPONSIVO MÓVIL */
+@media (max-width: 768px) {
+    .menu-grid {
+        grid-template-columns: 1fr; /* Una sola columna en celular */
+    }
+}
