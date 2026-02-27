@@ -1,0 +1,156 @@
+@import url('https://fonts.googleapis.com/css2?family=Miniver&family=Poppins:wght@300;400;700&display=swap');
+/* Reset y Fuentes */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Poppins", sans-serif;
+}
+
+header {
+    position: fixed;
+    width: 100%;
+    z-index: 100; 
+    background-color: #3b141c;
+    top: 0;
+}
+
+.navbar {
+    display: flex;
+    padding: 10px 50px; /* Más espacio a los lados */
+    align-items: center;
+    justify-content: space-between;
+    height: 80px;
+}
+
+.nav-logo {
+    text-decoration: none;
+    color: white;
+}
+
+/* MENÚ PARA ESCRITORIO */
+.nav-menu {
+    display: flex;
+    list-style: none;
+    gap: 15px;
+}
+
+.nav-link {
+    padding: 10px 18px;
+    color: white;
+    text-decoration: none;
+    transition: 0.3s ease;
+}
+
+.nav-link:hover {
+    color: #3b141c;
+    background-color: #e2750f;
+    border-radius: 20px;
+}
+
+/* ICONOS Y HAMBURGUESA */
+.nav-actions {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+.nav-login {
+    color: white;
+    font-size: 1.2rem;
+}
+
+.hamburger span {
+    display: block;
+    width: 28px;
+    height: 3px;
+    background: white;
+    margin: 5px 0;
+}
+/* --- ESTILOS CONTACTENOS FIGMA --- */
+.main-contact {
+    background-color: #ffffff; /* Fondo blanco como tu imagen */
+    padding: 120px 20px 60px;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.contact-header {
+    text-align: center;
+    margin-bottom: 60px;
+}
+
+.contact-main-title {
+    font-size: 3.5rem;
+    font-weight: 900;
+    color: #000;
+    margin: 0;
+}
+
+.orange-divider {
+    width: 150px;
+    height: 5px;
+    background-color: #e2750f;
+    margin: 10px auto 0;
+}
+
+/* Contenedor dividido en dos */
+.contact-flex-container {
+    display: flex;
+    justify-content: space-around;
+    align-items: flex-start;
+    max-width: 1100px;
+    width: 100%;
+    gap: 50px;
+}
+
+.contact-details-list {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    font-size: 1.1rem;
+    color: #333;
+}
+
+.form-wrapper {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.form-input, .form-textarea {
+    width: 100%;
+    padding: 15px;
+    border: 1px solid #000;
+    border-radius: 15px; /* Bordes redondeados del diseño */
+    font-size: 1rem;
+}
+
+.form-textarea {
+    height: 150px;
+    resize: none;
+}
+
+.submit-black-btn {
+    background-color: #000000; /* Botón negro según tu imagen */
+    color: #fff;
+    padding: 15px;
+    border: none;
+    border-radius: 15px;
+    font-size: 1.2rem;
+    font-weight: bold;
+    cursor: pointer;
+    margin-top: 10px;
+}
+
+/* Responsivo para celulares */
+@media (max-width: 768px) {
+    .contact-flex-container {
+        flex-direction: column;
+        align-items: center;
+    }
+}

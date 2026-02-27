@@ -1,0 +1,204 @@
+@import url('https://fonts.googleapis.com/css2?family=Miniver&family=Poppins:wght@300;400;700&display=swap');
+/* Reset y Fuentes */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Poppins", sans-serif;
+}
+
+header {
+    position: fixed;
+    width: 100%;
+    z-index: 100; 
+    background-color: #3b141c;
+    top: 0;
+}
+
+.navbar {
+    display: flex;
+    padding: 10px 50px; /* Más espacio a los lados */
+    align-items: center;
+    justify-content: space-between;
+    height: 80px;
+}
+
+.nav-logo {
+    text-decoration: none;
+    color: white;
+}
+
+/* MENÚ PARA ESCRITORIO */
+.nav-menu {
+    display: flex;
+    list-style: none;
+    gap: 15px;
+}
+
+.nav-link {
+    padding: 10px 18px;
+    color: white;
+    text-decoration: none;
+    transition: 0.3s ease;
+}
+
+.nav-link:hover {
+    color: #3b141c;
+    background-color: #e2750f;
+    border-radius: 20px;
+}
+
+/* ICONOS Y HAMBURGUESA */
+.nav-actions {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+.nav-login {
+    color: white;
+    font-size: 1.2rem;
+}
+
+.hamburger span {
+    display: block;
+    width: 28px;
+    height: 3px;
+    background: white;
+    margin: 5px 0;
+}
+/* --- ESTILOS PÁGINA GALERÍA --- */
+
+.gallery-page {
+    background-color: #ffffff; /* Fondo blanco de tu Figma */
+    padding: 120px 20px 60px; /* Espacio para que el header no lo tape */
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.title-container {
+    text-align: center;
+    margin-bottom: 50px;
+}
+
+.gallery-main-title {
+    font-family: 'Sora', sans-serif; 
+    font-size: 3.5rem; /* Tamaño grande como en tu imagen */
+    font-weight: 800;
+    color: #000000;
+    margin: 0;
+}
+
+.orange-line {
+    width: 120px;
+    height: 5px;
+    background-color: #e2750f; /* Naranja oficial de la guía */
+    margin: 10px auto 0;
+}
+
+/* Cuadrícula perfecta de 3 columnas */
+.gallery-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr); 
+    gap: 20px; 
+    max-width: 1100px;
+    width: 100%;
+    padding: 20px;
+}
+
+.gallery-photo {
+    width: 100%;
+    height: 250px; /* Altura fija para que todas se vean iguales */
+    overflow: hidden;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+}
+
+.gallery-photo img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover; /* Evita que las fotos se estiren o se vean mal */
+    transition: transform 0.4s ease;
+}
+
+.gallery-photo:hover img {
+    transform: scale(1.05); /* Efecto de zoom suave */
+}
+
+/* Ajuste para celulares */
+@media (max-width: 768px) {
+    .gallery-grid {
+        grid-template-columns: 1fr; /* En celular se pone una sola columna */
+    }
+    .gallery-main-title {
+        font-size: 2.5rem;
+    }
+}
+/* --- ESTILOS FINALES PARA GALERÍA --- */
+
+.body-galeria {
+    background-color: #ffffff !important; /* Fondo blanco total */
+    margin: 0;
+    padding: 0;
+}
+
+.contenedor-principal-galeria {
+    padding: 120px 20px 50px; /* Espacio para el header fijo */
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 100%;
+}
+
+.encabezado-galeria {
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+.titulo-galeria {
+    font-size: 3.5rem;
+    font-weight: 800;
+    color: #000000;
+    margin: 0;
+    font-family: sans-serif;
+}
+
+.linea-naranja {
+    width: 100px;
+    height: 5px;
+    background-color: #e2750f; /* Naranja oficial */
+    margin: 10px auto;
+}
+
+.rejilla-galeria {
+    display: grid !important; 
+    grid-template-columns: repeat(3, 1fr) !important; /* Fuerza 3 columnas iguales */
+    gap: 20px !important; /* Espacio entre fotos */
+    width: 100%;
+    max-width: 1100px; /* Ancho máximo para que no se estiren demasiado */
+    margin: 0 auto;
+}
+
+.caja-foto {
+    width: 100%;
+    height: 250px; /* Altura fija para que todas sean iguales */
+    border-radius: 8px;
+    overflow: hidden;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+.caja-foto img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover !important; /* Hace que la foto llene el cuadro sin deformarse */
+    display: block;
+}
+
+/* Si lo ves en un celular, se pone en 1 sola columna automáticamente */
+@media (max-width: 768px) {
+    .rejilla-galeria {
+        grid-template-columns: 1fr !important;
+    }
+}

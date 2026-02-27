@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Coffee - Registro</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="/css/registrar.css">
+</head>
+<body>
+
+    <header>
+        <nav class="navbar">
+            <a href="#" class="nav-logo">
+                <h2 class="nav-text">☕ Coffee</h2>
+            </a>
+
+            <input type="checkbox" id="menu-toggle" class="menu-toggle" style="display:none;">
+
+            <ul class="nav-menu">
+                <li class="nav-item"><a href="./index.html" class="nav-link">Home</a></li>
+                <li class="nav-item"><a href="./menu.html" class="nav-link">Menu</a></li>
+                <li class="nav-item"><a href="./galeria.html" class="nav-link">Galeria</a></li>
+                <li class="nav-item"><a href="./contactenos.html" class="nav-link">Contactenos</a></li>
+            </ul>
+
+            <div class="nav-actions">
+                <a href="./login.html" class="nav-login" title="Iniciar sesion">
+                    <i class="fa-regular fa-user"></i>
+                </a>
+            </div>
+        </nav>
+    </header>
+
+    <main class="register-container">
+        <div class="register-card">
+            <div class="avatar-header">
+                <i class="fa-solid fa-user-plus"></i>
+            </div>
+            
+            <h1>¡Unete a Coffee!</h1>
+            <p class="subtitle">Crea tu cuenta y disfruta de nuestros deliciosos y maravillosos cafes</p>
+
+            <form>
+                <div class="input-group full-width">
+                    <label><i class="fa-regular fa-id-card"></i> Numero de identificacion</label>
+                    <input type="text" placeholder="Ej 1077853307" required>
+                </div>
+                <div class="input-row">
+                    <div class="input-group">
+                        <label><i class="fa-regular fa-user"></i> Nombre</label>
+                        <input type="text" placeholder="Ej Luisa" required>
+                    </div>
+                    <div class="input-group">
+                        <label><i class="fa-regular fa-user"></i> Apellido</label>
+                        <input type="text" placeholder="Ej Carvajal" required>
+                    </div>
+                </div>
+
+                <div class="input-group full-width">
+                    <label><i class="fa-regular fa-envelope"></i> Correo Electronico</label>
+                    <input type="email" placeholder="Ej luisamariacarvajalospina548@gmail.com" required>
+                </div>
+
+                <div class="input-group full-width">
+                    <label><i class="fa-solid fa-phone"></i> Telefono</label>
+                    <input type="tel" placeholder="Ej 3115313005" required>
+                </div>
+
+                <div class="input-group full-width">
+                    <label><i class="fa-solid fa-lock"></i> Contraseña</label>
+                    <input type="password" placeholder="........." required>
+                </div>
+
+                <div class="input-group full-width">
+                    <div class="label-row">
+                        <label><i class="fa-regular fa-circle-check"></i> Confirmar Contraseña</label>
+                        <span class="hint">Minimo 6 caracteres</span>
+                    </div>
+                    <input type="password" placeholder="........." required>
+                </div>
+
+                <div class="terms">
+                    <label>
+                        <input type="checkbox" required> 
+                        Acepto <a href="#">Terminos y Condiciones</a> y la <a href="#">Politica de privacidad</a>
+                    </label>
+                </div>
+
+                <button type="submit" class="btn-register">Registrarme</button>
+            </form>
+                <p class="footer-link">¿Ya tienes cuenta? <a href="./login.html">Inicia Sesion Aqui</a></p>
+        </div>
+    </main>
+
+</body>
+</html>

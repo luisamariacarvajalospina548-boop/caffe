@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Coffee - Tu Carrito</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="css/compras.css">
+</head>
+<body>
+
+    <header>
+        <nav class="navbar">
+            <a href="#" class="nav-logo">
+                <h2 class="nav-text">☕ Coffee</h2>
+            </a>
+
+            <input type="checkbox" id="menu-toggle" class="menu-toggle" style="display:none;">
+
+            <ul class="nav-menu">
+                <li class="nav-item"><a href="./index.html" class="nav-link">Home</a></li>
+                <li class="nav-item"><a href="./menu.html" class="nav-link">Menu</a></li>
+                <li class="nav-item"><a href="./galeria.html" class="nav-link">Galeria</a></li>
+                <li class="nav-item"><a href="./contactenos.html" class="nav-link">Contactenos</a></li>
+            </ul>
+
+            <div class="nav-actions">
+                <a href="./login.html" class="nav-login" title="Iniciar sesion">
+                    <i class="fa-regular fa-user"></i>
+                </a>
+            </div>
+        </nav>
+    </header>
+
+    <main class="cart-container">
+        <div class="cart-title-section">
+            <h1><i class="fa-solid fa-cart-shopping"></i> Tu Carrito</h1>
+            <p>Revisa Tus Productos Antes de Finalizar La Compra</p>
+        </div>
+
+        <div class="cart-layout">
+            <section class="cart-empty-section">
+                <div class="empty-card">
+                    <i class="fa-solid fa-cart-arrow-down big-icon"></i>
+                    <h2>Tu carrito esta vacio</h2>
+                    <p>¡Descubre nuestros cafes y no te quedes sin el tuyo!</p>
+                    <a href="./menu.html" class="btn-visit">
+                        <i class="fa-solid fa-magnifying-glass"></i> Visitar Coffee
+                    </a>
+                </div>
+            </section>
+
+            <aside class="cart-sidebar">
+                <div class="sidebar-box">
+                    <h3><i class="fa-regular fa-clipboard"></i> Resumen del pedido</h3>
+                    <div class="row"><span>Subtotal</span><span>$0</span></div>
+                    <div class="row"><span>Envio</span><span class="free-badge">GRATIS</span></div>
+                    <div class="row total-box"><span>TOTAL</span><span>$0</span></div>
+                </div>
+
+                <div class="sidebar-box">
+                    <h3><i class="fa-regular fa-compass"></i> Informacion del Envio</h3>
+                    <div class="form-group">
+                        <label>Direccion Completa</label>
+                        <input type="text" class="dark-input">
+                    </div>
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label>Ciudad</label>
+                            <input type="text" class="dark-input">
+                        </div>
+                        <div class="form-group">
+                            <label>Codigo Postal</label>
+                            <input type="text" class="dark-input">
+                        </div>
+                    </div>
+
+                    <h3>Metodo de Pago</h3>
+                    <div class="payment-dropdown">
+                        <span><i class="fa-solid fa-money-bill-1-wave"></i> Efectivo Contra Entrega</span>
+                        <i class="fa-solid fa-chevron-down"></i>
+                    </div>
+
+                    <button class="btn-finish">
+                        <i class="fa-solid fa-check"></i> Finalizar Compra
+                    </button>
+
+                    <div class="trust-icons">
+                        <p><i class="fa-solid fa-shield-halved"></i> Compra Segura y Protegida</p>
+                        <p><i class="fa-solid fa-truck-fast"></i> Envio Gratis en Compras +50.000</p>
+                        <p><i class="fa-solid fa-headset"></i> Atencion al Cliente 24/7</p>
+                    </div>
+                </div>
+            </aside>
+        </div>
+    </main>
+
+</body>
+</html>
